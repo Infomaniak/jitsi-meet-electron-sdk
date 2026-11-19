@@ -1,5 +1,10 @@
 # Jitsi Meet Electron SDK
 
+> ⚠️ **DEPRECATED — this repository is archived.** Development continues at
+> [Infomaniak/desktop-kMeet-sdk](https://github.com/Infomaniak/desktop-kMeet-sdk).
+> Same git history, same releases (`6.1.x` tags), same GitHub Packages distribution
+> (`@infomaniak/jitsi-meet-electron-sdk`). Open new issues and PRs there.
+
 SDK for integrating Jitsi Meet into Electron applications.
 
 The SDK is built for `contextIsolation: true` (and, where possible, `sandbox: true`)
